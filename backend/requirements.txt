@@ -4,3 +4,5 @@ sqlalchemy
 supabase
 python-dotenv
 pydantic
+email-validator
+psycopg2-binary
